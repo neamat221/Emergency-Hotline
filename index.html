@@ -1,0 +1,270 @@
+<!DOCTYPE html> 
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grid layout </title>
+
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    
+    <style>
+        @keyframes pulse {
+            0%, 100% {
+                opacity: 1;
+                transform: scale(1);
+            }
+            50% {
+                opacity: 0.8;
+                transform: scale(1.1);
+            }
+        }
+    </style>
+   
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="flex items-center justify-between px-4 py-2 bg-gray-100">
+        <div class="flex items-center gap-2 max-w-[195.72px] h-50px">
+            <img src="assets/logo-dark.png" alt="logo" class="w-10 h-10">
+            <p class="text-xl font-bold"> Emergency <br>Service </p>
+        </div>
+        <div class="flex items-center gap-20 w-[400px] h-10 "> 
+            <div class="flex items-center gap-1 cursor-pointer" title="Click to earn a coin!">
+                <img id="heart-icon" src="assets/heart.png" alt="heart" class="w-10 h-10 hover:scale-110 transition">
+                <span id="heart-click-count" class="text-xs font-bold text-white px-2 py-1 bg-pink-500 rounded-full">0</span>
+            </div>
+            <div class="flex items-center gap-1">
+                <img src="assets/coin.png" alt="coin" class="w-10 h-10">
+                <span id="coin-count-display" class="text-lg font-bold text-yellow-600">5</span>
+            </div>
+            <div class="flex items-center gap-2">
+                <span id="copy-count-display" class="text-xs font-bold text-white px-2 py-1 bg-red-500 rounded-full">0</span>
+                <button id="navbar-copy-btn" class="btn btn-primary">Copy</button>
+            </div>
+        </div>
+    </nav>
+
+
+    <!--Banner-->
+    <div class="flex flex-col items-center justify-center gap-4 py-8 bg-[#006747] mt-6 text-white mb-6">
+        <img src="assets/logo.png" alt="banner" class="w-25 h-25">
+        <h2  class="text-2xl font-bold">Emergency Service Directory</h2>
+        <p>Government Emergency Services at Your Fingertip – A Project by  Government of the People’s Republic of Bangladesh.</p>
+    </div>
+
+
+
+    <!--card all-->
+     
+    <div class="parent_div bg-gray-200 flex ">
+        <!-- just Card -->   
+        <div class="card_div  grid grid-cols-3 gap-4 flex-wrap flex items-center justify-center">
+            <!-- Card 1 -->
+            <div id="card-1" class="card1_div w-[282px] h-[280px] bg-white p-2 m-4 rounded-lg flex flex-col items-center">
+
+                <div class="card1_img_div flex items-center gap-45 w-[282px] ">
+                    <img src="assets/emergency.png" alt="ambulance" class="w-10 h-10 bg-gray-300 p-2 rounded-lg  ml-2">
+                    <img src="assets/heart.png" alt="ambulance" class="w-10 h-10">
+                </div>
+                <div class="card1_text_div mt-4 mb-4">
+                    <h3 class="text-lg font-bold">National Emergency Number</h3>
+                    <p id="phone-1">Emergency</p>
+
+                    <h2 class="text-2xl font-bold  mt-4 mb-2">999</h2>
+                    <button class="btn btn-primary bg-gray-400">All</button>
+                </div>
+                <div class="button_div flex items-center gap-2 w-[282px]">
+                    <button id="copy-btn-1" class="btn btn-primary bg-gray-400 w-[130px]">Copy</button>   
+                    <button id="call-btn-1" class="btn btn-primary w-[130px]">Call</button>
+                </div>
+                
+
+            </div>
+
+            <div id="card-2" class="card1_div w-[282px] h-[280px] bg-white p-2 m-4 rounded-lg flex flex-col items-center">
+
+                <div class="card1_img_div flex items-center gap-45 w-[282px] ">
+                    <img src="assets/police.png" alt="ambulance" class="w-10 h-10 bg-gray-300 p-2 rounded-lg  ml-2">
+                    <img src="assets/heart.png" alt="ambulance" class="w-10 h-10">
+                </div>
+                <div class="card1_text_div mt-4 mb-4">
+                    <h3 class="text-lg font-bold">Police Helpline Number</h3>
+                    <p id="phone-2">Police</p>
+
+                    <h2 class="text-2xl font-bold  mt-4 mb-2">999</h2>
+                    <button class="btn btn-primary bg-gray-400">All</button>
+                </div>
+                <div class="button_div flex items-center gap-2 w-[282px]">
+                    <button id="copy-btn-2" class="btn btn-primary bg-gray-400 w-[130px]">Copy</button>   
+                    <button id="call-btn-2" class="btn btn-primary w-[130px]">Call</button>
+                </div>
+                
+
+            </div>
+            <div id="card-3" class="card1_div w-[282px] h-[280px] bg-white p-2 m-4 rounded-lg flex flex-col items-center">
+
+                <div class="card1_img_div flex items-center gap-45 w-[282px] ">
+                    <img src="assets/fire-service.png" alt="ambulance" class="w-10 h-10 bg-gray-300 p-2 rounded-lg  ml-2">
+                    <img src="assets/heart.png" alt="ambulance" class="w-10 h-10">
+                </div>
+                <div class="card1_text_div mt-4 mb-4">
+                    <h3 class="text-lg font-bold">Fire Service Number</h3>
+                    <p id="phone-3">Fire Service</p>
+
+                    <h2 class="text-2xl font-bold  mt-4 mb-2">999</h2>
+                    <button class="btn btn-primary bg-gray-400">All</button>
+                </div>
+                <div class="button_div flex items-center gap-2 w-[282px]">
+                    <button id="copy-btn-3" class="btn btn-primary bg-gray-400 w-[130px]">Copy</button>   
+                    <button id="call-btn-3" class="btn btn-primary w-[130px]">Call</button>
+                </div>
+                
+
+            </div>
+            <div id="card-4" class="card1_div w-[282px] h-[280px] bg-white p-2 m-4 rounded-lg flex flex-col items-center">
+
+                <div class="card1_img_div flex items-center gap-45 w-[282px] ">
+                    <img src="assets/ambulance.png" alt="ambulance" class="w-10 h-10 bg-gray-300 p-2 rounded-lg  ml-2">
+                    <img src="assets/heart.png" alt="ambulance" class="w-10 h-10">
+                </div>
+                <div class="card1_text_div mt-4 mb-4">
+                    <h3 class="text-lg font-bold">Ambulance Service</h3>
+                    <p id="phone-4">Ambulance</p>
+
+                    <h2 class="text-2xl font-bold  mt-4 mb-2">1994-999999</h2>
+                    <button class="btn btn-primary bg-gray-400">All</button>
+                </div>
+                <div class="button_div flex items-center gap-2 w-[282px]">
+                    <button id="copy-btn-4" class="btn btn-primary bg-gray-400 w-[130px]">Copy</button>   
+                    <button id="call-btn-4" class="btn btn-primary w-[130px]">Call</button>
+                </div>
+                
+
+            </div>
+            <div id="card-5" class="card1_div w-[282px] h-[280px] bg-white p-2 m-4 rounded-lg flex flex-col items-center">
+
+                <div class="card1_img_div flex items-center gap-45 w-[282px] ">
+                    <img src="assets/emergency.png" alt="ambulance" class="w-10 h-10 bg-gray-300 p-2 rounded-lg  ml-2">
+                    <img src="assets/heart.png" alt="ambulance" class="w-10 h-10">
+                </div>
+                <div class="card1_text_div mt-4 mb-4">
+                    <h3 class="text-lg font-bold">Women & Child Helpline</h3>
+                    <p id="phone-5">Women & Child</p>
+
+                    <h2 class="text-2xl font-bold  mt-4 mb-2">109</h2>
+                    <button class="btn btn-primary bg-gray-400">All</button>
+                </div>
+                <div class="button_div flex items-center gap-2 w-[282px]">
+                    <button id="copy-btn-5" class="btn btn-primary bg-gray-400 w-[130px]">Copy</button>   
+                    <button id="call-btn-5" class="btn btn-primary w-[130px]">Call</button>
+                </div>
+                
+
+            </div>
+            <div id="card-6" class="card1_div w-[282px] h-[280px] bg-white p-2 m-4 rounded-lg flex flex-col items-center">
+
+                <div class="card1_img_div flex items-center gap-45 w-[282px] ">
+                    <img src="assets/emergency.png" alt="ambulance" class="w-10 h-10 bg-gray-300 p-2 rounded-lg  ml-2">
+                    <img src="assets/heart.png" alt="ambulance" class="w-10 h-10">
+                </div>
+                <div class="card1_text_div mt-4 mb-4">
+                    <h3 class="text-lg font-bold">Anti-Corruption Helpline</h3>
+                    <p id="phone-6">Anti-Corruption</p>
+
+                    <h2 class="text-2xl font-bold  mt-4 mb-2">106</h2>
+                    <button class="btn btn-primary bg-gray-400">All</button>
+                </div>
+                <div class="button_div flex items-center gap-2 w-[282px]">
+                    <button id="copy-btn-6" class="btn btn-primary bg-gray-400 w-[130px]">Copy</button>   
+                    <button id="call-btn-6" class="btn btn-primary w-[130px]">Call</button>
+                </div>
+                
+
+            </div>
+            <div id="card-7" class="card1_div w-[282px] h-[280px] bg-white p-2 m-4 rounded-lg flex flex-col items-center">
+
+                <div class="card1_img_div flex items-center gap-45 w-[282px] ">
+                    <img src="assets/emergency.png" alt="ambulance" class="w-10 h-10 bg-gray-300 p-2 rounded-lg  ml-2">
+                    <img src="assets/heart.png" alt="ambulance" class="w-10 h-10">
+                </div>
+                <div class="card1_text_div mt-4 mb-4">
+                    <h3 class="text-lg font-bold">Electricity Helpline</h3>
+                    <p id="phone-7">Electricity</p>
+
+                    <h2 class="text-2xl font-bold  mt-4 mb-2">16268</h2>
+                    <button class="btn btn-primary bg-gray-400">All</button>
+                </div>
+                <div class="button_div flex items-center gap-2 w-[282px]">
+                    <button id="copy-btn-7" class="btn btn-primary bg-gray-400 w-[130px]">Copy</button>   
+                    <button id="call-btn-7" class="btn btn-primary w-[130px]">Call</button>
+                </div>
+                
+
+            </div>
+            <div id="card-8" class="card1_div w-[282px] h-[280px] bg-white p-2 m-4 rounded-lg flex flex-col items-center">
+
+                <div class="card1_img_div flex items-center gap-45 w-[282px] ">
+                    <img src="assets/emergency.png" alt="ambulance" class="w-10 h-10 bg-gray-300 p-2 rounded-lg  ml-2">
+                    <img src="assets/heart.png" alt="ambulance" class="w-10 h-10">
+                </div>
+                <div class="card1_text_div mt-4 mb-4">
+                    <h3 class="text-lg font-bold">Brac Helpline</h3>
+                    <p id="phone-8">Brac</p>
+
+                    <h2 class="text-2xl font-bold  mt-4 mb-2">85146</h2>
+                    <button class="btn btn-primary bg-gray-400">All</button>
+                </div>
+                <div class="button_div flex items-center gap-2 w-[282px]">
+                    <button id="copy-btn-8" class="btn btn-primary bg-gray-400 w-[130px]">Copy</button>   
+                    <button id="call-btn-8" class="btn btn-primary w-[130px]">Call</button>
+                </div>
+                
+
+            </div>
+            <div id="card-9" class="card1_div w-[282px] h-[280px] bg-white p-2 m-4 rounded-lg flex flex-col items-center">
+
+                <div class="card1_img_div flex items-center gap-45 w-[282px] ">
+                    <img src="assets/Bangladesh-Railway.png" alt="ambulance" class="w-10 h-10 bg-gray-300 p-2 rounded-lg  ml-2">
+                    <img src="assets/heart.png" alt="ambulance" class="w-10 h-10">
+                </div>
+                <div class="card1_text_div mt-4 mb-4">
+                    <h3 class="text-lg font-bold">Bangladesh Railway Helpline </h3>
+                    <p id="phone-9">Railway</p>
+
+                    <h2 class="text-2xl font-bold  mt-4 mb-2">654645</h2>
+                    <button class="btn btn-primary bg-gray-400">All</button>
+                </div>
+                <div class="button_div flex items-center gap-2 w-[282px]">
+                    <button id="copy-btn-9" class="btn btn-primary bg-gray-400 w-[130px]">Copy</button>   
+                    <button id="call-btn-9" class="btn btn-primary w-[130px]">Call</button>
+                </div>
+                
+
+            </div>
+
+        </div>
+
+
+        <!-- History -->
+        <div id="history-section" class="History_div w-[380px] h-[900px] bg-white rounded-lg shadow-md p-4 ml-4">
+            <div>
+                <div class="flex items-center justify-between gap-2 bg-red-200 rounded-lg p-3 mb-4">
+                    <h2 class="text-xl font-bold ">Call History</h2>
+                    <button id="clear-history-btn" class="btn btn-primary bg-gray-400 w-[120px]">Clear</button>   
+                </div>
+                <div id="history-list" class="overflow-y-auto h-[800px]">
+                    <h2 class="text-center text-gray-400 mt-4">Call history will appear here</h2>
+                </div>
+            </div>
+        </div>
+    </div>
+
+   
+    
+   
+
+     <script src="index.js"></script>
+</body>
+</html> 
